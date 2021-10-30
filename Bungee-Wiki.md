@@ -9,7 +9,7 @@ Removes all instances of a character or a substring or removes a specific charac
 
 If removal of a specific range of characters is required, the `$upperLimitOption` should be an integer that denotes the position of the final character to be removed.
 
-```
+```php
 getOuttaHere($string, $removeMe, $upperLimitOption)
 
 // Example removing specific character
@@ -39,7 +39,7 @@ Splits a string into two array items at a given character position, option to re
 
 If the string is to be split evenly (or in the event of an odd number of characters, with one more character in the final string), then leave out the options.
 
-```
+```php
 goHalves($string, $separator, $removeCharacterOption)
 
 
@@ -57,7 +57,7 @@ goHalves('abcdefghijk'); // --> ['abcde', 'fghijk']
 
 Concatenates two strings
 
-```
+```php
 joinUp($str1, $str2);
 
 joinUp('Hello', ' World'); // --> Hello World
@@ -68,7 +68,7 @@ joinUp('Hello', ' World'); // --> Hello World
 
 Make string all uppercase.
 
-```
+```php
 shout($string)
 
 shout('Hello world'); // --> 'HELLO WORLD'
@@ -79,7 +79,7 @@ shout('Hello world'); // --> 'HELLO WORLD'
 
 Prepends a string onto another string.
 
-```
+```php
 stickToFront($string, $stringToPrepend)
 
 stickToFront('World', 'Hello '); // --> 'Hello World'
@@ -90,7 +90,7 @@ stickToFront('World', 'Hello '); // --> 'Hello World'
 
 Appends a string onto another string.
 
-```
+```php
 stickToEnd($string, $stringToAppend)
 
 stickToEnd('Hello ', 'World'); // --> 'Hello World'
@@ -101,7 +101,7 @@ stickToEnd('Hello ', 'World'); // --> 'Hello World'
 
 Make string all lowercase.
 
-```
+```php
 whisper($string)
 
 whisper('Hello world'); // --> 'hello world'
