@@ -1,83 +1,6 @@
 Bungee uses a `Cord` class with the following methods for manipulating strings:
 
 
-## joinUp()
-
-Concatenates two strings
-
-```
-joinUp($str1, $str2);
-
-joinUp('Hello', ' World'); // --> Hello World
-```
-
-
-## goHalves()
-
-Splits a string into two array items at a given character position, option to remove the character where the strings are split.
-
-`$separator` is optional and should be an integer value, `$removeCharacterOption` should be a boolean `(default = false)`.
-
-If the string is to be split evenly (or in the event of an odd number of characters, with one more character in the final string), then leave out the options.
-
-```
-goHalves($string, $separator, $removeCharacterOption)
-
-
-// Example with options
-
-goHalves('Hello World!', 6, true); // --> ['Hello', 'World']
-
-// Example without options
-
-goHalves('abcdefghijk'); // --> ['abcde', 'fghijk']
-```
-
-
-## stickToFront()
-
-Prepends a string onto another string.
-
-```
-stickToFront($string, $stringToPrepend)
-
-stickToFront('World', 'Hello '); // --> 'Hello World'
-```
-
-
-## stickToEnd()
-
-Appends a string onto another string.
-
-```
-stickToEnd($string, $stringToAppend)
-
-stickToEnd('Hello ', 'World'); // --> 'Hello World'
-```
-
-
-## shout()
-
-Make string all uppercase.
-
-```
-shout($string)
-
-shout('Hello world'); // --> 'HELLO WORLD'
-```
-
-
-## whisper()
-
-Make string all lowercase.
-
-```
-whisper($string)
-
-whisper('Hello world'); // --> 'hello world'
-```
-
-
 ## getOuttaHere()
 
 Remove all instances of a character or a substring or removes a specific character or substring from a given string. 
@@ -105,4 +28,81 @@ getOuttaHere('The quick, quick brown fox', 5, 11); // --> 'The quick brown fox'
 
 getOuttaHere('The quick brown fox jumps and the slow red fox jumps', ' jumps'); // --> 'The quick brown fox and the slow red fox'
 
+```
+
+
+## goHalves()
+
+Splits a string into two array items at a given character position, option to remove the character where the strings are split.
+
+`$separator` is optional and should be an integer value, `$removeCharacterOption` should be a boolean `(default = false)`.
+
+If the string is to be split evenly (or in the event of an odd number of characters, with one more character in the final string), then leave out the options.
+
+```
+goHalves($string, $separator, $removeCharacterOption)
+
+
+// Example with options
+
+goHalves('Hello World!', 6, true); // --> ['Hello', 'World']
+
+// Example without options
+
+goHalves('abcdefghijk'); // --> ['abcde', 'fghijk']
+```
+
+
+## joinUp()
+
+Concatenates two strings
+
+```
+joinUp($str1, $str2);
+
+joinUp('Hello', ' World'); // --> Hello World
+```
+
+
+## shout()
+
+Make string all uppercase.
+
+```
+shout($string)
+
+shout('Hello world'); // --> 'HELLO WORLD'
+```
+
+
+## stickToFront()
+
+Prepends a string onto another string.
+
+```
+stickToFront($string, $stringToPrepend)
+
+stickToFront('World', 'Hello '); // --> 'Hello World'
+```
+
+
+## stickToEnd()
+
+Appends a string onto another string.
+
+```
+stickToEnd($string, $stringToAppend)
+
+stickToEnd('Hello ', 'World'); // --> 'Hello World'
+```
+
+
+## whisper()
+
+Make string all lowercase.
+
+```
+whisper($string)
+
+whisper('Hello world'); // --> 'hello world'
 ```
