@@ -1,4 +1,3 @@
-
 Bungee uses a `Cord` class with the following methods for manipulating strings:
 
 
