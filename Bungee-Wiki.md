@@ -79,7 +79,11 @@ whisper('Hello world'); // --> 'hello world'
 
 ## getOuttaHere()
 
-Remove all instances of a character or a substring, a specific character or substring from a given string. `$removeMe` takes either a character (all instances will be removed), a substring or an integer, where the integer is the position of the character in the string. If removal of multiple characters using positioning is required, the `$upperLimitOption` should be an integer to show the final character to be removed.
+Remove all instances of a character or a substring or removes a specific character or substring from a given string. 
+
+`$removeMe` takes either a character (all instances will be removed), a substring (all instances will be removed) or an integer, where the integer is the position of the character in the string. 
+
+If removal of a specific range of characters is required, the `$upperLimitOption` should be an integer that denotes the position of the final character to be removed.
 
 ```
 getOuttaHere($string, $removeMe, $upperLimitOption)
@@ -94,10 +98,10 @@ getOuttaHere('The quick brown fox', 'o'); // --> 'The quick brwn fx'
 
 // Example removing a specific substring
 
-getOuttaHere('The quick brown fox', 5, 10); // --> 'The brown fox'
+getOuttaHere('The quick, quick brown fox', 5, 11); // --> 'The quick brown fox'
 
 // Example removing all instances of a substring
 
-getOuttaHere('The quick brown fox jumps', ' jumps'); // --> 'The quick brown fox'
+getOuttaHere('The quick brown fox jumps and the slow red fox jumps', ' jumps'); // --> 'The quick brown fox and the slow red fox'
 
 ```
