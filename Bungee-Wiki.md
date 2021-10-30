@@ -3,7 +3,7 @@ Bungee uses a `Cord` class with the following methods for manipulating strings:
 
 ## getOuttaHere()
 
-Remove all instances of a character or a substring or removes a specific character or substring from a given string. 
+Removes all instances of a character or a substring or removes a specific character or substring from a given string. 
 
 `$removeMe` takes either a character (all instances will be removed), a substring (all instances will be removed) or an integer, where the integer is the position of the character in the string. 
 
