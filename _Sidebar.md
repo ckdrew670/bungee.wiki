@@ -1,7 +1,7 @@
 ## At a glance
 
-[joinUp()](#joinUp())
+[joinUp()](#joinup)
 
-[goHalves()](#goHalves())
+[goHalves()](#gohalves)
 
-[stickToFront()](#stickToFront())
+[stickToFront()](#sticktofront)
