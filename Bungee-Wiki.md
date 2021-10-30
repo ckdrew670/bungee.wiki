@@ -15,12 +15,21 @@ joinUp('Hello', ' World'); // --> Hello World
 ## goHalves()
 
 Splits a string into two array items at a given character position, option to remove the character where the strings are split.
-Separator should be an integer value, `$removeCharacterOption` should be a boolean `(default = false)`.
+`$separator` is optional and should be an integer value, `$removeCharacterOption` should be a boolean `(default = false)`.
+
+If the string is to be split evenly (or in the event of an odd number of characters, with one more character in the final string), then leave out the options.
 
 ```
 goHalves($string, $separator, $removeCharacterOption)
 
+
+// Example with options
+
 goHalves('Hello World!', 6, true); // --> ['Hello', 'World']
+
+// Example without options
+
+goHalves('abcdefghijk'); // --> ['abcde', 'fghijk']
 ```
 
 
