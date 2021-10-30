@@ -14,8 +14,8 @@ joinUp('Hello', ' World'); // --> Hello World
 
 ## goHalves()
 
-Split a string into two array items at a given character position, option to remove the character where the strings are split.
-Separator should be an integer value, $removeCharacterOption should be a boolean (default = false).
+Splits a string into two array items at a given character position, option to remove the character where the strings are split.
+Separator should be an integer value, `$removeCharacterOption` should be a boolean `(default = false)`.
 
 ```
 goHalves($string, $separator, $removeCharacterOption)
