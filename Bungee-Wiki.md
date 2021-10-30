@@ -33,3 +33,62 @@ stickToFront($string, $stringToPrepend)
 
 stickToFront('World', 'Hello '); // --> 'Hello World'
 ```
+
+
+## stickToEnd()
+
+Appends a string onto another string.
+
+```
+stickToEnd($string, $stringToAppend)
+
+stickToEnd('Hello ', 'World'); // --> 'Hello World'
+```
+
+
+## shout()
+
+Make string all uppercase.
+
+```
+shout($string)
+
+shout('Hello world'); // --> 'HELLO WORLD'
+```
+
+
+## whisper()
+
+Make string all lowercase.
+
+```
+whisper($string)
+
+whisper('Hello world'); // --> 'hello world'
+```
+
+
+## getOuttaHere()
+
+Remove all instances of a character or a substring, a specific character or substring from a given string. `$removeMe` takes either a character (all instances will be removed), a substring or an integer, where the integer is the position of the character in the string. If removal of multiple characters using positioning is required, the `$upperLimitOption` should be an integer to show the final character to be removed.
+
+```
+getOuttaHere($string, $removeMe, $upperLimitOption)
+
+// Example removing specific character
+
+getOuttaHere('The quick brown fox', 5); // --> 'The uick brown fox'
+
+// Example removing all instances of a character
+
+getOuttaHere('The quick brown fox', 'o'); // --> 'The quick brwn fx'
+
+// Example removing a specific substring
+
+getOuttaHere('The quick brown fox', 5, 10); // --> 'The brown fox'
+
+// Example removing all instances of a substring
+
+getOuttaHere('The quick brown fox jumps', ' jumps'); // --> 'The quick brown fox'
+
+```
