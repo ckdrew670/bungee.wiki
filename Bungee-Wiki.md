@@ -1,5 +1,23 @@
 Bungee uses a `Cord` class with the following methods for manipulating strings:
 
+## capitalise()
+
+Capitalises the first letter of the first word in the string. Option to capitalise the first letter of all words in the string.
+
+`$all` is a boolean value, defaults to false. If capitalisation of all words in the string is required, set `$all` to true.
+
+```php
+capitalise($string, $all)
+
+// Example capitalising first letter of first word only
+
+capitalise('a sentence needs to start with a capital.'); // --> 'A sentence needs to start with a capital.'
+
+// Example capitalising first letter of all words
+
+capitalise('dr joe bloggs'); // --> 'Dr Joe Bloggs'
+```
+
 
 ## getOuttaHere()
 
