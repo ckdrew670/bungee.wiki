@@ -1,5 +1,7 @@
 ## At a glance
 
+[capitalise()](#capitalise)
+
 [getOuttaHere()](#getOuttaHere)
 
 [goHalves()](#gohalves)
