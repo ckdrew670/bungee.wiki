@@ -15,7 +15,7 @@ capitalise('a sentence needs to start with a capital.'); // --> 'A sentence need
 
 // Example capitalising first letter of all words
 
-capitalise('dr joe bloggs'); // --> 'Dr Joe Bloggs'
+capitalise('dr joe bloggs', true); // --> 'Dr Joe Bloggs'
 ```
 
 
