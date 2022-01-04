@@ -18,7 +18,7 @@
 
 [camel()](#camel)
 
-
+[contains()](#contains)
 
 ## I want to ...
 
@@ -41,3 +41,5 @@
 [split a string into two array items](#split)
 
 [make a string camel case](#camel)
+
+[find out if a string contains a certain character, substring or list of characters/substrings](#contains)
