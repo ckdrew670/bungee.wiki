@@ -2,7 +2,7 @@
 
 [capitalise()](#capitalise)
 
-[getOuttaHere()](#getOuttaHere)
+[remove()](#remove)
 
 [split()](#gohalves)
 
@@ -10,30 +10,30 @@
 
 [shout()](#shout)
 
-[stickToFront()](#sticktofront)
+[prepend()](#prepend)
 
-[stickToEnd()](#sticktoend)
+[append()](#append)
 
-[whisper()](#whisper)
+[lower()](#lower)
 
 
 
 ## I want to ...
 
-[append a string onto another string](#sticktoend)
+[append a string onto another string](#append)
 
 [capitalise the first letter of a string](#capitalise)
 
 [capitalise the first letter of all words in a string](#capitalise)
 
-[concatenate two strings](#joinup)
+[concatenate two strings](#join)
 
-[make string uppercase](#shout)
+[make string uppercase](#upper)
 
-[make string lowercase](#whisper)
+[make string lowercase](#lower)
 
-[prepend a string onto another string](#sticktofront)
+[prepend a string onto another string](#prepend)
 
-[remove a character or substring from a string](#getouttahere)
+[remove a character or substring from a string](#remove)
 
-[split a string into two array items](#gohalves)
+[split a string into two array items](#split)
