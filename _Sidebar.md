@@ -18,9 +18,10 @@
 
 [camel()](#camel)
 
+[kebab()](#kebab)
+
 [contains()](#contains)
 
-[kebab()](#kebab)
 
 ## I want to ...
 
