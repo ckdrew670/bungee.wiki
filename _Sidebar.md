@@ -28,6 +28,8 @@
 
 [singular()](#singular)
 
+[slug()](#slug)
+
 [split()](#gohalves)
 
 [upper()](#upper)
@@ -52,6 +54,8 @@
 
 [create an excerpt based on number of words](#wordLimit)
 
+[create a slug-friendly string](#slug)
+
 [find out if a string contains a certain character, substring or list of characters/substrings](#contains)
 
 [find out the length of a string](#length)
@@ -69,6 +73,8 @@
 [make string kebab case](#kebab)
 
 [make a word plural](#plural)
+
+[make a string slug-friendly](#slug)
 
 [make a word singular](#singular)
 
