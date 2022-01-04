@@ -8,15 +8,13 @@
 
 [join()](#join)
 
-[shout()](#shout)
+[upper()](#upper)
 
 [prepend()](#prepend)
 
 [append()](#append)
 
 [lower()](#lower)
-
-[upper()](#upper)
 
 
 
