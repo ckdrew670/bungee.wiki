@@ -124,3 +124,17 @@ lower($string)
 
 lower('Hello world'); // --> 'hello world'
 ```
+
+## camel()
+
+Make string camelcase.
+
+```php
+camel($string)
+
+camel('Hello world'); // --> 'helloWorld'
+
+camel('hello_world'); // --> 'helloWorld'
+
+camel('hello-world'); // --> 'helloWorld'
+```
