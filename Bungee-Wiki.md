@@ -127,7 +127,7 @@ lower('Hello world'); // --> 'hello world'
 
 ## camel()
 
-Make string camelcase.
+Make string camelCase.
 
 ```php
 camel($string)
@@ -141,7 +141,7 @@ camel('hello-world'); // --> 'helloWorld'
 
 ## kebab()
 
-Make string kebabcase.
+Make string kebab-case.
 
 ```php
 kebab($string)
