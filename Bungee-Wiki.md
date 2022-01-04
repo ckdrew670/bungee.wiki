@@ -71,14 +71,14 @@ goHalves('abcdefghijk'); // --> ['abcde', 'fghijk']
 ```
 
 
-## joinUp()
+## join()
 
 Concatenates two strings
 
 ```php
-joinUp($str1, $str2);
+join($str1, $str2);
 
-joinUp('Hello', ' World'); // --> Hello World
+join('Hello', ' World'); // --> Hello World
 ```
 
 
