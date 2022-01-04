@@ -214,3 +214,27 @@ Returns the singular of a word
 singular($string)
 
 singular('children'); // --> 'child'
+```
+
+## wordCount()
+
+Returns the number of words in the string
+
+```php
+wordCount($string)
+
+wordCount('The quick brown fox'); // --> 4
+```
+
+## wordLimit()
+
+Truncates a string at a given word limit and adds ... to the end (as in an excerpt).
+`$limit` is the number of words the string should be limited to and the optional `$after` parameter customises the string appended to the end (default ` ...`)
+
+```php
+wordLimit($string, $limit, $after)
+
+wordLimit('The quick brown fox', 2); // --> 'The quick ...'
+
+wordLimit('The quick brown fox', 2, '.'); // --> 'The quick.'
+```
