@@ -182,3 +182,35 @@ length($string)
 
 length('Hello world'); // --> 11
 ```
+
+## excerpt()
+
+Truncates a string at a given limit and adds ... to the end (as in an excerpt).
+`$limit` is the number of characters the string should be limited to and the optional `$after` parameter customises the string appended to the end (default ` ...`)
+
+```php
+excerpt($string, $limit, $after)
+
+excerpt('Hello world', 5); // --> 'Hello ...'
+
+excerpt('Hello world', 5, '.'); // --> 'Hello.'
+```
+
+## plural()
+
+Returns the plural of a word
+
+```php
+plural($string)
+
+plural('child'); // --> 'children'
+```
+
+## singular()
+
+Returns the singular of a word
+
+```php
+singular($string)
+
+singular('children'); // --> 'child'
