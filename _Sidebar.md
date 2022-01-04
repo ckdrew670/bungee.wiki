@@ -16,6 +16,8 @@
 
 [lower()](#lower)
 
+[camel()](#camel)
+
 
 
 ## I want to ...
@@ -37,3 +39,5 @@
 [remove a character or substring from a string](#remove)
 
 [split a string into two array items](#split)
+
+[make a string camel case](#camel)
