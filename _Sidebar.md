@@ -6,7 +6,7 @@
 
 [goHalves()](#gohalves)
 
-[joinUp()](#joinup)
+[join()](#join)
 
 [shout()](#shout)
 
