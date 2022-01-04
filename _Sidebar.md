@@ -30,7 +30,9 @@
 
 [slug()](#slug)
 
-[split()](#gohalves)
+[snake()](#snake)
+
+[split()](#split)
 
 [upper()](#upper)
 
@@ -71,6 +73,8 @@
 [make string camel case](#camel)
 
 [make string kebab case](#kebab)
+
+[make string snake case](#snake)
 
 [make a word plural](#plural)
 
