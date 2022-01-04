@@ -30,6 +30,11 @@
 
 [upper()](#upper)
 
+[wordCount()](#wordCount)
+
+[wordLimit()](#wordLimit)
+
+
 
 ## I want to ...
 
@@ -41,11 +46,17 @@
 
 [concatenate two strings](#join)
 
-[create an excerpt](#excerpt)
+[create an excerpt based on number of characters](#excerpt)
+
+[create an excerpt based on number of words](#wordLimit)
 
 [find out if a string contains a certain character, substring or list of characters/substrings](#contains)
 
 [find out the length of a string](#length)
+
+[find out the number of words in a string](#wordCount)
+
+[limit the number of words in a string](#wordLimit)
 
 [make string uppercase](#upper)
 
@@ -65,4 +76,6 @@
 
 [split a string into two array items](#split)
 
-[truncate a string](#excerpt)
+[truncate a string based on number of characters](#excerpt)
+
+[truncate a string based on number of words](#wordLimit)
