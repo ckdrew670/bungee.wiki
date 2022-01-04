@@ -139,6 +139,20 @@ camel('hello_world'); // --> 'helloWorld'
 camel('hello-world'); // --> 'helloWorld'
 ```
 
+## kebab()
+
+Make string kebabcase.
+
+```php
+kebab($string)
+
+kebab('Hello world'); // --> 'hello-world'
+
+kebab('hello_world'); // --> 'hello-world'
+
+kebab('helloWorld'); // --> 'hello-world'
+```
+
 ## contains()
 
 Find out if a string contains a character or substring, or multiple characters/substrings.
