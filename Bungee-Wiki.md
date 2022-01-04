@@ -1,4 +1,4 @@
-Bungee uses a `Cord` class with the following methods for manipulating strings. Some of these methods use the Laravel Illuminate/Support package:
+Bungee uses a `Cord` class with the following methods for manipulating strings:
 
 ## capitalise()
 
