@@ -16,6 +16,8 @@
 
 [lower()](#lower)
 
+[upper()](#upper)
+
 
 
 ## I want to ...
