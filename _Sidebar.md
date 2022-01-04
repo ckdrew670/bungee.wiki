@@ -20,6 +20,8 @@
 
 [contains()](#contains)
 
+[kebab()](#kebab)
+
 ## I want to ...
 
 [append a string onto another string](#append)
@@ -41,5 +43,7 @@
 [split a string into two array items](#split)
 
 [make a string camel case](#camel)
+
+[make a string kebab case](#kebab)
 
 [find out if a string contains a certain character, substring or list of characters/substrings](#contains)
