@@ -138,3 +138,19 @@ camel('hello_world'); // --> 'helloWorld'
 
 camel('hello-world'); // --> 'helloWorld'
 ```
+
+## contains()
+
+Find out if a string contains a character or substring, or multiple characters/substrings.
+
+`$substring` takes either a string or an array of strings. This method returns a boolean and is case sensitive.
+
+```php
+contains($string, $substring)
+
+contains('Hello world', 'world'); // --> true
+
+contains('hello there world', 'W'); // --> false
+
+contains('hello there world', ['hello', 'there']); // --> true
+```
