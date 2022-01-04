@@ -8,6 +8,8 @@
 
 [contains()](#contains)
 
+[excerpt()](#excerpt)
+
 [join()](#join)
 
 [kebab()](#kebab)
@@ -16,9 +18,13 @@
 
 [lower()](#lower)
 
+[plural()](#plural)
+
 [prepend()](#prepend)
 
 [remove()](#remove)
+
+[singular()](#singular)
 
 [split()](#gohalves)
 
@@ -35,6 +41,8 @@
 
 [concatenate two strings](#join)
 
+[create an excerpt](#excerpt)
+
 [find out if a string contains a certain character, substring or list of characters/substrings](#contains)
 
 [find out the length of a string](#length)
@@ -47,8 +55,14 @@
 
 [make string kebab case](#kebab)
 
+[make a word plural](#plural)
+
+[make a word singular](#singular)
+
 [prepend a string onto another string](#prepend)
 
 [remove a character or substring from a string](#remove)
 
 [split a string into two array items](#split)
+
+[truncate a string](#excerpt)
