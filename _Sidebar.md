@@ -24,6 +24,8 @@
 
 [remove()](#remove)
 
+[replace()](#replace)
+
 [singular()](#singular)
 
 [split()](#gohalves)
@@ -73,6 +75,8 @@
 [prepend a string onto another string](#prepend)
 
 [remove a character or substring from a string](#remove)
+
+[replace a character or substring within a string with another character/substring](#replace)
 
 [split a string into two array items](#split)
 
