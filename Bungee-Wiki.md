@@ -238,3 +238,21 @@ wordLimit('The quick brown fox', 2); // --> 'The quick ...'
 
 wordLimit('The quick brown fox', 2, '.'); // --> 'The quick.'
 ```
+
+## replace()
+
+Replaces an existing character or substring with a given character or substring. This method is case sensitive.
+If there is more than one instance of the original substring, all substrings will be replaced by default (eg. example 2)
+The `$replacement` parameter can also be an array of strings that will replace the originals in sequential order and ignore any further instances of the original.
+
+```php
+replace($string, $original, $replacement)
+
+replace('The quick brown fox jumps over the lazy dog', 'the', 'a'); // --> 'The quick brown fox jumps over a lazy dog'
+
+replace('the quick brown fox jumps over the lazy dog', 'the', 'a'); // --> 'a quick brown fox jumps over a lazy dog'
+
+replace('the quick brown fox jumps over the lazy dog', 'the', ['A', 'one']); // --> 'A quick brown fox jumps over one lazy dog'
+
+replace('I need to buy ?, ? and ?', '?', ['bananas', 'milk']); // --> 'I need to buy bananas, milk and ?'
+```
