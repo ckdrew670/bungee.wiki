@@ -19,7 +19,7 @@ capitalise('dr joe bloggs', true); // --> 'Dr Joe Bloggs'
 ```
 
 
-## getOuttaHere()
+## remove()
 
 Removes all instances of a character or a substring or removes a specific character or substring from a given string. 
 
@@ -28,28 +28,28 @@ Removes all instances of a character or a substring or removes a specific charac
 If removal of a specific range of characters is required, the `$upperLimitOption` should be an integer that denotes the position of the final character to be removed.
 
 ```php
-getOuttaHere($string, $removeMe, $upperLimitOption)
+remove($string, $removeMe, $upperLimitOption)
 
 // Example removing specific character
 
-getOuttaHere('The quick brown fox', 5); // --> 'The uick brown fox'
+remove('The quick brown fox', 5); // --> 'The uick brown fox'
 
 // Example removing all instances of a character
 
-getOuttaHere('The quick brown fox', 'o'); // --> 'The quick brwn fx'
+remove('The quick brown fox', 'o'); // --> 'The quick brwn fx'
 
 // Example removing a specific substring
 
-getOuttaHere('The quick, quick brown fox', 5, 11); // --> 'The quick brown fox'
+remove('The quick, quick brown fox', 5, 11); // --> 'The quick brown fox'
 
 // Example removing all instances of a substring
 
-getOuttaHere('The quick brown fox jumps and the slow red fox jumps', ' jumps'); // --> 'The quick brown fox and the slow red fox'
+remove('The quick brown fox jumps and the slow red fox jumps', ' jumps'); // --> 'The quick brown fox and the slow red fox'
 
 ```
 
 
-## goHalves()
+## split()
 
 Splits a string into two array items at a given character position, option to remove the character where the strings are split.
 
@@ -58,16 +58,16 @@ Splits a string into two array items at a given character position, option to re
 If the string is to be split evenly (or in the event of an odd number of characters, with one more character in the final string), then leave out the options.
 
 ```php
-goHalves($string, $separator, $removeCharacterOption)
+split($string, $separator, $removeCharacterOption)
 
 
 // Example with options
 
-goHalves('Hello World!', 6, true); // --> ['Hello', 'World']
+split('Hello World!', 6, true); // --> ['Hello', 'World']
 
 // Example without options
 
-goHalves('abcdefghijk'); // --> ['abcde', 'fghijk']
+split('abcdefghijk'); // --> ['abcde', 'fghijk']
 ```
 
 
@@ -93,34 +93,34 @@ shout('Hello world'); // --> 'HELLO WORLD'
 ```
 
 
-## stickToFront()
+## prepend()
 
 Prepends a string onto another string.
 
 ```php
-stickToFront($string, $stringToPrepend)
+prepend($string, $stringToPrepend)
 
-stickToFront('World', 'Hello '); // --> 'Hello World'
+prepend('World', 'Hello '); // --> 'Hello World'
 ```
 
 
-## stickToEnd()
+## append()
 
 Appends a string onto another string.
 
 ```php
-stickToEnd($string, $stringToAppend)
+append($string, $stringToAppend)
 
-stickToEnd('Hello ', 'World'); // --> 'Hello World'
+append('Hello ', 'World'); // --> 'Hello World'
 ```
 
 
-## whisper()
+## lower()
 
 Make string all lowercase.
 
 ```php
-whisper($string)
+lower($string)
 
-whisper('Hello world'); // --> 'hello world'
+lower('Hello world'); // --> 'hello world'
 ```
