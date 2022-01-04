@@ -22,6 +22,8 @@
 
 [contains()](#contains)
 
+[length()](#length)
+
 
 ## I want to ...
 
@@ -48,3 +50,5 @@
 [make a string kebab case](#kebab)
 
 [find out if a string contains a certain character, substring or list of characters/substrings](#contains)
+
+[find out the length of a string](#length)
