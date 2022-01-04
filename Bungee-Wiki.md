@@ -1,6 +1,5 @@
 Bungee uses a `Cord` class with the following methods for manipulating strings:
 
-# Case
 
 ## capitalise()
 
@@ -96,8 +95,6 @@ snake('hello-world'); // --> 'hello_world'
 
 snake('helloWorld'); // --> 'hello_world'
 ```
-
-# Substrings
 
 ## join()
 
@@ -221,8 +218,6 @@ contains('hello there world', ['hello', 'donkey']); // --> true
 contains('hello there world', ['hello', 'donkey'], true); // --> false
 ```
 
-# String Information
-
 ## length()
 
 Returns the length of a string as an integer.
@@ -242,8 +237,6 @@ wordCount($string)
 
 wordCount('The quick brown fox'); // --> 4
 ```
-
-# Truncation
 
 ## excerpt()
 
@@ -270,8 +263,6 @@ wordLimit('The quick brown fox', 2); // --> 'The quick ...'
 
 wordLimit('The quick brown fox', 2, '.'); // --> 'The quick.'
 ```
-
-# Words
 
 ## plural()
 
