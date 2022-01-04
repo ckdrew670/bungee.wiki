@@ -95,23 +95,27 @@ upper('Hello world'); // --> 'HELLO WORLD'
 
 ## prepend()
 
-Prepends a string onto another string.
+Prepends a string onto another string. Option to check if string already starts with that string and add it if not by passing `true` as the `$check` parameter (default `false`).
 
 ```php
-prepend($string, $stringToPrepend)
+prepend($string, $stringToPrepend, $check)
 
 prepend('World', 'Hello '); // --> 'Hello World'
+
+prepend('/path/to/file/', '/', true); // --> '/path/to/file/'
 ```
 
 
 ## append()
 
-Appends a string onto another string.
+Appends a string onto another string. Option to check if string already ends with that string and add it if not by passing `true` as the `$check` parameter (default `false`).
 
 ```php
-append($string, $stringToAppend)
+append($string, $stringToAppend, $check)
 
 append('Hello ', 'World'); // --> 'Hello World'
+
+append('/path/to/file/', '/', true); // --> '/path/to/file/'
 ```
 
 
@@ -270,4 +274,19 @@ slug('Hello world'); // --> 'hello-world'
 slug('hello_world/'); // --> 'hello-world'
 
 slug('hello@world'); // --> 'hello-at-world'
+```
+
+
+## snake()
+
+Make string snake_case.
+
+```php
+snake($string)
+
+snake('Hello world'); // --> 'hello_world'
+
+snake('hello-world'); // --> 'hello_world'
+
+snake('helloWorld'); // --> 'hello_world'
 ```
