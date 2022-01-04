@@ -82,14 +82,14 @@ join('Hello', ' World'); // --> Hello World
 ```
 
 
-## shout()
+## upper()
 
 Make string all uppercase.
 
 ```php
-shout($string)
+upper($string)
 
-shout('Hello world'); // --> 'HELLO WORLD'
+upper('Hello world'); // --> 'HELLO WORLD'
 ```
 
 
