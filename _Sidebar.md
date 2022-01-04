@@ -4,7 +4,7 @@
 
 [getOuttaHere()](#getOuttaHere)
 
-[goHalves()](#gohalves)
+[split()](#gohalves)
 
 [join()](#join)
 
