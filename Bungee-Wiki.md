@@ -256,3 +256,18 @@ replace('the quick brown fox jumps over the lazy dog', 'the', ['A', 'one']); // 
 
 replace('I need to buy ?, ? and ?', '?', ['bananas', 'milk']); // --> 'I need to buy bananas, milk and ?'
 ```
+
+
+## slug()
+
+Make string slug-friendly.
+
+```php
+slug($string)
+
+slug('Hello world'); // --> 'hello-world'
+
+slug('hello_world/'); // --> 'hello-world'
+
+slug('hello@world'); // --> 'hello-at-world'
+```
