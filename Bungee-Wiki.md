@@ -148,7 +148,7 @@ Find out if a string contains a character or substring, or multiple characters/s
 `$all` defaults to false but set this option to true if you want to check that all substrings in the array are present. Without this option, the method will return true if at least one of the strings in the `$substrings` array is present.
 
 ```php
-contains($string, $substring)
+contains($string, $substring, $all)
 
 contains('Hello world', 'world'); // --> true
 
