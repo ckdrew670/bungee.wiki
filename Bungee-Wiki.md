@@ -172,3 +172,13 @@ contains('hello there world', ['hello', 'donkey']); // --> true
 
 contains('hello there world', ['hello', 'donkey'], true); // --> false
 ```
+
+## length()
+
+Returns the length of a string as an integer.
+
+```php
+length($string)
+
+length('Hello world'); // --> 11
+```
