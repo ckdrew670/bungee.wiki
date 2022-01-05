@@ -283,3 +283,23 @@ singular($string)
 
 singular('children'); // --> 'child'
 ```
+
+## urlEncode()
+
+Encodes a query string for a URL
+
+```php
+urlEncode($string)
+
+urlEncode('hello-world/?'); // --> 'hello-world%2F%3F'
+```
+
+## urlDecode()
+
+Decodes a query string from a URL
+
+```php
+urlDecode($string)
+
+urlDecode('hello-world%2F%3F'); // --> 'hello-world/?'
+```
