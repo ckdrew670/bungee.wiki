@@ -8,6 +8,8 @@
 
 [contains()](#contains)
 
+[count()](#count)
+
 [excerpt()](#excerpt)
 
 [join()](#join)
@@ -55,6 +57,8 @@
 [capitalise the first letter of all words in a string](#capitalise)
 
 [concatenate two strings](#join)
+
+[count the number of times a character or substring appears](#count)
 
 [create an excerpt based on number of characters](#excerpt)
 
