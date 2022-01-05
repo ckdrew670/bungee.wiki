@@ -238,6 +238,16 @@ wordCount($string)
 wordCount('The quick brown fox'); // --> 4
 ```
 
+## count()
+
+Returns the number of times a given character or substring occurs in a string
+
+```php
+count($string, $substring)
+
+count('The quick brown fox', 'o'); // --> 2
+```
+
 ## excerpt()
 
 Truncates a string at a given limit and adds ... to the end (as in an excerpt).
