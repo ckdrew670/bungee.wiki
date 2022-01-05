@@ -36,6 +36,10 @@
 
 [upper()](#upper)
 
+[urlEncode()](#urlEncode)
+
+[urlDecode()](#urlDecode)
+
 [wordCount()](#wordCount)
 
 [wordLimit()](#wordLimit)
@@ -57,6 +61,10 @@
 [create an excerpt based on number of words](#wordLimit)
 
 [create a slug-friendly string](#slug)
+
+[decode a query string from a URL](#urlDecode)
+
+[encode a query string for a URL](#urlEncode)
 
 [find out if a string contains a certain character, substring or list of characters/substrings](#contains)
 
